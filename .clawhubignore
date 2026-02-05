@@ -1,0 +1,19 @@
+# Ignore dependencies and git metadata
+node_modules
+.git
+.DS_Store
+
+# Ignore build artifacts (optional, depending on if you publish src or dist)
+# Keeping dist for now as it is the executable part for the skill
+# dist
+
+# Ignore environment variables
+.env
+.env.*
+
+# Ignore logs
+*.log
+
+# Ignore IDE files
+.vscode
+.idea
